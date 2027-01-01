@@ -1,3 +1,4 @@
+<img width="1650" height="999" alt="grafik grad L" src="https://github.com/user-attachments/assets/7aa4242f-4e59-4649-b37d-990602b4527e" />
 # graduasi-mortalitas-indonesia
 In the context of mortality, graduation aims to smooth out the probability-of-death values ​​derived from the processing of observational data. The Heligman-Pollard model is a parametric model capable of graduating mortality probabilities by representing human mortality through three primary components.
 # Pemodelan Mortalitas Indonesia (2015–2019) & Simulasi Premi Asuransi Jiwa Berjangka
