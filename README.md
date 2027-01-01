@@ -29,6 +29,7 @@ Proyek ini menganalisis data kependudukan dan kematian Indonesia periode **2015�
 - **Sensitivitas Usia Masuk:** Kenaikan usia masuk dari **25 tahun → 40 tahun → 55 tahun** meningkatkan beban premi tahunan secara signifikan seiring naiknya risiko kematian dalam rentang 10 tahun polis.
 
 <img width="1650" height="999" alt="grafik grad L" src="https://github.com/user-attachments/assets/7aa4242f-4e59-4649-b37d-990602b4527e" />
+<img width="1658" height="978" alt="grafik grad P" src="https://github.com/user-attachments/assets/bb9be640-6186-4911-b605-99811a23b6f0" />
 
 ## 📂 Struktur Repositori
 ```text
