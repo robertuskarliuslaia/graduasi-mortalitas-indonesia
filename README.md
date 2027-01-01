@@ -1,4 +1,3 @@
-<img width="1650" height="999" alt="grafik grad L" src="https://github.com/user-attachments/assets/7aa4242f-4e59-4649-b37d-990602b4527e" />
 # graduasi-mortalitas-indonesia
 In the context of mortality, graduation aims to smooth out the probability-of-death values ​​derived from the processing of observational data. The Heligman-Pollard model is a parametric model capable of graduating mortality probabilities by representing human mortality through three primary components.
 # Pemodelan Mortalitas Indonesia (2015–2019) & Simulasi Premi Asuransi Jiwa Berjangka
@@ -29,7 +28,7 @@ Proyek ini menganalisis data kependudukan dan kematian Indonesia periode **2015�
 - **Perbedaan Risiko Gender:** Tingkat mortalitas dan estimasi premi bersih tahunan untuk **perempuan secara konsisten lebih rendah dibandingkan laki-laki** pada seluruh skenario usia masuk.
 - **Sensitivitas Usia Masuk:** Kenaikan usia masuk dari **25 tahun → 40 tahun → 55 tahun** meningkatkan beban premi tahunan secara signifikan seiring naiknya risiko kematian dalam rentang 10 tahun polis.
 
-*(Tips: Sisipkan 2–3 gambar grafik terbaik di sini, misalnya: kurva $q_x$ observasi vs. graduasi skala logaritmik, grafik komponen Heligman-Pollard, dan diagram batang perbandingan premi bersih tahunan.)*
+<img width="1650" height="999" alt="grafik grad L" src="https://github.com/user-attachments/assets/7aa4242f-4e59-4649-b37d-990602b4527e" />
 
 ## 📂 Struktur Repositori
 ```text
